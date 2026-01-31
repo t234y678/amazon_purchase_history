@@ -1,0 +1,23 @@
+# Chrome profile (contains login session)
+chrome_profile/
+browser_profile/
+
+# Output CSV files (contain personal order data)
+*.csv
+
+# Debug files
+debug_*.py
+*.html
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
